@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clase 10</title>
+    <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+    <section class="formulario">
+        <h1>Contacte con nuestro Staff</h1>
+        <h2>Ya es Cliente?</h2>
+        <h4>Si ya es cliente, por favor genere su consulta haciendo <a href="#">Click Aquí.</a></h4>
+        <h2>Nuevo Cliente?</h2>
+        <div class="formularioConsulta">
+            <form class="form" action="./datos.php" method="post">
+                <div>
+                    <label for="nombre">Nombre Completo *</label>
+                    <br>
+                    <input type="text" placeholder="Indique su nombre" name="nombre" id="nombre" required minlength="3">
+                </div>
+                <div>
+                    <label for="email">Correo electrónico *</label>
+                    <br>
+                    <input type="email" placeholder="ejemplo@gmail.com" name="email" id="email" required>
+                </div>
+                <div>
+                    <label for="pais">País de origen</label>
+                    <br>
+                    <select name="pais" id="pais">
+                        <option value="#" disabled selected>País de origen...</option>
+                        <option value="01">Argentina</option>
+                        <option value="02">Perú</option>
+                        <option value="03">Venezuela</option>
+                    </select>
+                </div>
+                <div>
+                    <label for="mensaje">Mensaje *</label>
+                    <br>
+                    <textarea name="mensaje" id="mensaje" cols="30" rows="10"></textarea>
+                </div>
+                <div>
+                    <input id="botonEnviar" type="submit" value="Registrarme">
+                </div>
+                <div>
+                    <br>
+                    <br>
+                    <a class="iniciar" href="./login.html">Ya poseo una cuenta!!!</a>
+                    <br>
+                    <br>
+                    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Illo, sit! Numquam, fuga fugiat nihil quod deleniti minus, excepturi reprehenderit commodi repudiandae possimus officia aut quisquam accusamus! Quia veniam tempora necessitatibus.</p>
+                </div>
+            </form>
+        </div>
+        
+    </section>
+    <section class="mapa">
+        <h2>Aquí nos enconramos</h2>
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3900.8060719535906!2d-77.0274112248577!3d-12.125417443370344!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9105c81c605ea5e1%3A0x17328a8b49d37914!2sISIL%20-%20Miraflores!5e0!3m2!1ses!2spe!4v1717511718353!5m2!1ses!2spe" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </section>
+</body>
+</html>

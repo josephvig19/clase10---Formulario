@@ -1,0 +1,46 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+.formulario{
+    text-align: center;
+}
+.formularioConsulta{
+    text-align: center;
+    width: 30%;
+    margin: auto;
+    background: linear-gradient(45deg,violet,blue,cyan);
+    padding: 20px 5px;
+    margin-top: 20px;
+    color: white;
+}
+textarea{
+    resize: none;
+}
+
+#botonEnviar{
+    color: white;
+    background: radial-gradient(red,blue,cyan);
+    padding: 10px;
+}
+.iniciar{
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+    border-radius: 20px;
+}
+.iniciar:hover{
+    color: red;
+    background-color: white;
+    border: 2px red solid;
+    box-shadow: 0px 0px 10px red;
+}
+input,select,label,textarea{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+}
+.mapa{
+    width: 100%;
+    text-align: center;
+}
